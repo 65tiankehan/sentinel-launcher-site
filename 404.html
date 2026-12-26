@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#090705">
+  <title>404 · 这条路没有入口｜SENTINEL Launcher</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    html, body { min-height: 100%; margin: 0; }
+    body {
+      display: grid;
+      place-items: center;
+      min-height: 100vh;
+      min-height: 100dvh;
+      padding: 28px 18px;
+      overflow-x: hidden;
+      color: #f7efe7;
+      font-family: "Archivo", "Segoe UI", "Microsoft YaHei", sans-serif;
+      background:
+        radial-gradient(ellipse 50% 60% at 83% 10%, rgba(249,115,22,.21), transparent 72%),
+        radial-gradient(ellipse 48% 62% at 7% 100%, rgba(186,72,18,.11), transparent 72%),
+        #090705;
+    }
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background-image: linear-gradient(rgba(255,230,205,.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,230,205,.035) 1px, transparent 1px);
+      background-size: 92px 92px;
+      -webkit-mask-image: radial-gradient(ellipse at 58% 40%, #000, transparent 78%);
+      mask-image: radial-gradient(ellipse at 58% 40%, #000, transparent 78%);
+    }
+    main { position: relative; width: min(100%, 820px); text-align: center; }
+    .brand { display: flex; align-items: center; gap: 10px; width: max-content; margin: 0 auto clamp(45px, 9vh, 90px); text-decoration: none; }
+    .brand img { width: 50px; height: 50px; border-radius: 12px; box-shadow: 0 8px 26px rgba(249,115,22,.22); }
+    .brand span { color: #fff5eb; font-size: 27px; font-weight: 900; font-style: italic; letter-spacing: .055em; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 10px; margin: 0 0 21px; color: #fb9a54; font-size: 12px; font-weight: 650; letter-spacing: .19em; }
+    .eyebrow::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #f97316; box-shadow: 0 0 18px #f97316; }
+    .code { margin: 0 0 -7px; color: transparent; font-size: clamp(6rem, 21vw, 11.7rem); font-weight: 900; line-height: 1; letter-spacing: -.075em; -webkit-text-stroke: 1.5px rgba(249,115,22,.48); user-select: none; }
+    h1 { margin: 0; font-size: clamp(2.25rem, 7.5vw, 4.3rem); font-weight: 850; line-height: 1.14; letter-spacing: -.045em; }
+    h1 span { color: #f97316; }
+    p { max-width: 36rem; margin: 23px auto 0; color: #b9aa9b; font-family: "Segoe UI", "Microsoft YaHei", sans-serif; font-size: 16px; line-height: 1.9; }
+    nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 33px; }
+    a.button { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 25px; border: 1px solid rgba(255,232,210,.14); border-radius: 999px; color: #f8eadc; font-size: 14px; font-weight: 650; text-decoration: none; background: rgba(255,244,232,.045); transition: border-color .2s, background .2s, transform .2s; }
+    a.button:hover { border-color: rgba(249,115,22,.5); background: rgba(249,115,22,.1); transform: translateY(-1px); }
+    a.button.primary { border-color: #f97316; color: #1a0d05; background: linear-gradient(135deg,#ff9b52,#f97316); box-shadow: 0 10px 32px rgba(249,115,22,.19); }
+    a.button.primary:hover { background: linear-gradient(135deg,#ffa564,#fb7f28); }
+    a:focus-visible { outline: 2px solid #ffd6a4; outline-offset: 4px; }
+    footer { margin-top: clamp(46px, 8vh, 78px); color: #75685c; font-size: 11px; letter-spacing: .08em; }
+    @media (max-width: 640px) { h1 span { display: block; } }
+    @media (max-width: 460px) { .brand { margin-bottom: 42px; } .brand img { width: 43px; height: 43px; } .brand span { font-size: 23px; } nav { flex-direction: column; align-items: stretch; } }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="brand" href="/sentinel-launcher-site/" aria-label="SENTINEL Launcher 首页">
+      <img src="/sentinel-launcher-site/assets/brand/icon-ember-vigil.png" width="50" height="50" alt="">
+      <span>SENTINEL</span>
+    </a>
+    <p class="eyebrow">SIGNAL LOST · 404</p>
+    <div class="code" aria-hidden="true">404</div>
+    <h1>夜深了，<span>这条路没有入口。</span></h1>
+    <p>你要找的页面不存在，或已经换了位置。回到控制台，路仍然在那里。</p>
+    <nav aria-label="404 页面导航">
+      <a class="button primary" href="/sentinel-launcher-site/">返回 SENTINEL 官网</a>
+      <a class="button" href="https://github.com/65tiankehan/sentinel-launcher-site/issues">报告失效链接</a>
+    </nav>
+    <footer>SENTINEL LAUNCHER · LOCAL FIRST. QUIETLY YOURS.</footer>
+  </main>
+</body>
+</html>
